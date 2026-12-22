@@ -266,6 +266,5 @@ The sample dataset also includes baggage, invoices, single and split payments, a
 - **Institution:** Fatih Sultan Mehmet Vakıf University
 - **Department:** Software Engineering
 - **Project Type:** University Database Course Assignment
-- **GitHub Repository:** [ship-managment-system](https://github.com/neselimoglu/ship-managment-system)
 
 The primary objective of this project is to apply relational database design principles, normalization, SQL programming, stored procedures, database constraints, and transaction management to a practical application scenario.
