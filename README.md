@@ -165,8 +165,8 @@ The application follows a layered structure that separates database access, appl
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/neselimoglu/ship-managment-system.git
-cd ship-managment-system
+git clone https://github.com/neselimoglu/cruise-and-ship-management-system.git
+cd cruise-and-ship-management-system
 ```
 
 ### 2. Configure Database Connection
